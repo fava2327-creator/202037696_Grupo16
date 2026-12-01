@@ -1,3 +1,11 @@
+# ============================================================
+# UNIVERSIDAD NACIONAL ABIERTA Y A DISTANCIA - UNAD
+# Curso: Lenguajes Interpretados
+# Grupo: 16
+# Autor: Frank Alejandro Vanegas
+# ============================================================
+
+
 mapa_bme680 = { 
     "0x60": {"status": True, "calib_val": 12, "limit": 100}, 
     "0x61": {"status": True, "calib_val": 55, "limit": 200}, 
