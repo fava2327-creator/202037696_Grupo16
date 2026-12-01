@@ -1,0 +1,40 @@
+%%timeit
+# ESCENARIO 5: Copie exactamente este bloque en Google Colab
+angulos_eje_robot = [45.5, 90.2, 12.3, 179.9] * 4000
+
+def procesar_coordenadas_servo():
+    # Ineficiencia: Conversión continua y redundante de tipos de datos en la CPU
+    angulos_enteros = []
+    for angulo in angulos_eje_robot:
+        cadena_texto = str(angulo)
+        parte_entera = cadena_texto.split('.')[0]
+        valor_final = int(parte_entera)
+        angulos_enteros.append(valor_final)
+    return angulos_enteros
+
+procesar_coordenadas_servo()
+
+%%timeit
+ANGULOS_EJE_ROBOT = [45.5, 90.2, 12.3, 179.9] * 4000
+
+
+def procesar_coordenadas_servo(angulos: list[float]) -> list[int]:
+    """Convierte lecturas flotantes de ángulos a enteros y valida rango."""
+    return [int(angulo) for angulo in angulos if 0.0 <= angulo <= 180.0]
+
+
+resultado = procesar_coordenadas_servo(ANGULOS_EJE_ROBOT)
+def validar_y_procesar_servo(angulos: list[float]) -> list[int]:
+    """Valida rango físico del servomotor (0° a 180°) y convierte a entero."""
+    angulos_validos = []
+    for angulo in angulos:
+        if not 0.0 <= angulo <= 180.0:
+            print(f"ALERTA TÉCNICA: Ángulo {angulo}° fuera de límite (0°-180°).")
+        else:
+            angulos_validos.append(int(angulo))
+    return angulos_validos
+
+
+lecturas_prueba = [45.5, 90.2, 12.3, 179.9, 195.4]
+resultado = validar_y_procesar_servo(lecturas_prueba)
+print("Ángulos válidos enviados al servomotor:", resultado)
