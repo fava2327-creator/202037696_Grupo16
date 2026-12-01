@@ -1,3 +1,12 @@
+# ============================================================
+# UNIVERSIDAD NACIONAL ABIERTA Y A DISTANCIA - UNAD
+# Curso: Lenguajes Interpretados
+# Grupo: 16
+# Tarea 2: Control de presión en red de gas natural
+# Escenario 2: Dosificación de presión
+# Autor: Frank Alejandro Vanegas
+# ============================================================
+
 caudal_l_min = 10.0
 for ciclo in range(50):
     if caudal_l_min > 25:
