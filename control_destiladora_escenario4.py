@@ -2,8 +2,6 @@
 # UNIVERSIDAD NACIONAL ABIERTA Y A DISTANCIA - UNAD
 # Curso: Lenguajes Interpretados
 # Grupo: 16
-# Tarea 2: Control de presión en red de gas natural
-# Escenario 2: Dosificación de presión
 # Autor: Frank Alejandro Vanegas
 # ============================================================
 
