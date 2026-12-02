@@ -275,7 +275,7 @@ def ejecutar_hidrocarburos():
         "Consumo de Potencia": "< 1.5 W",
         "Rango de Medicion (Velocidad)": "0 a ±7 m/s",
         "Salida Analogica": "4-20 mA (Activa, precision 0.1%, max 600 ohm)",
-Usa el código con precaución.
+
 "Salidas Digitales": "1x Salida de Pulsos (OCT) / 1x Salida de Rele",
 "Precision": "Superior al ±1.0%",
 "Protocolo de Red": "Modbus RTU / ASCII (Esclavo ID: 1)",
