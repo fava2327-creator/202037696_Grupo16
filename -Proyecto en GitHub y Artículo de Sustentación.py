@@ -361,10 +361,10 @@ def ejecutar_hidrocarburos():
         print("-" * 50)
         time.sleep(0.3)
 
-     if intentos >= max_intentos:
-        print("\n[BLOQUEO DE SEGURIDAD] Límite numérico de consultas alcanzado.")
-        print("[INFO] Proceso finalizado para liberar memoria de buffer.")
-
+        if intentos >= max_intentos:
+         print("\n[BLOQUEO DE SEGURIDAD] Límite numérico de consultas alcanzado.")
+         print("[INFO] Proceso finalizado para liberar memoria de buffer.")
+ 
 
 def ejecutar_analizador_redes():
     """Consulta parámetros eléctricos en un analizador Power SDM."""
